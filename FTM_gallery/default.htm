@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Finite-type maps on compact surfaces</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font: 1rem/1.55 "Instrument Sans", system-ui, sans-serif;
+      color: #1c2529;
+      background: #f3f2ec;
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { width: min(100% - 2rem, 88rem); margin: 3rem auto; }
+    h1, h2 { line-height: 1.16; font-family: "Instrument Serif", Georgia, serif; }
+    h1 { max-width: 20ch; margin: 0 0 .65rem; font-size: clamp(2.4rem, 6vw, 4.5rem); }
+    header p { max-width: 60ch; margin: 0 0 2rem; }
+    .views { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+    article { background: #fff; border: 1px solid #d8dad5; border-radius: .7rem; overflow: hidden; }
+    article h2 { margin: 0 0 .45rem; font-size: clamp(1.5rem, 3vw, 2.05rem); }
+    article p { margin: 0; }
+    .description { padding: 1.15rem 1.25rem .85rem; }
+    iframe { width: 100%; height: clamp(26rem, 43vw, 37rem); display: block; border: 0; }
+    nav { display: flex; flex-wrap: wrap; gap: .65rem 1.3rem; padding: .65rem 1.25rem 1rem; }
+    a { color: #155f58; text-underline-offset: .13em; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: .23em; }
+
+    @media (max-width: 52rem) {
+      .views { grid-template-columns: 1fr; }
+      main { margin: 1.75rem auto; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Finite-type maps on compact surfaces</h1>
+      <p>Drag each surface to rotate it. Scroll over it or pinch to zoom. The interactive views use WebGL. The images, interactive views and website were created using OpenAI Codex.</p>
+    </header>
+
+    <section class="views" aria-label="Interactive surface figures">
+      <article>
+        <div class="description">
+          <h2>Square torus</h2>
+          <p>The singular value of the map on the annulus lands on a repelling fixed point.</p>
+        </div>
+        <iframe title="Rotatable square torus Julia set" loading="lazy" src="square-torus.html"></iframe>
+        <nav aria-label="Square torus figures">
+          <a href="square-torus.html">Open viewer separately</a>
+          <a href="square-torus.png">High-resolution still</a>
+        </nav>
+      </article>
+
+      <article>
+        <div class="description">
+          <h2>Hopf torus</h2>
+          <p>The same construction on a torus with non-real conformal class.</p>
+        </div>
+        <iframe title="Rotatable Hopf torus Julia set" loading="lazy" src="hopf-torus.html"></iframe>
+        <nav aria-label="Hopf torus figures">
+          <a href="hopf-torus.html">Open viewer separately</a>
+          <a href="hopf-torus.png">High-resolution still</a>
+        </nav>
+      </article>
+
+      <article>
+        <div class="description">
+          <h2>Julia set with a symmetric pants domain</h2>
+          <p>The map is defined on one half of a genus-two Lawson surface. Both critical values land in the complementary pants.</p>
+        </div>
+        <iframe title="Rotatable Julia set with a symmetric pants domain" loading="lazy" src="symmetric-pants.html"></iframe>
+        <nav aria-label="Symmetric pants figures">
+          <a href="symmetric-pants.html">Open viewer separately</a>
+          <a href="symmetric-decomposition.html">View the two pants</a>
+          <a href="symmetric-cover.png">Universal covering diagram</a>
+        </nav>
+      </article>
+
+      <article>
+        <div class="description">
+          <h2>Julia set on a Lawson surface</h2>
+          <p>The two cubic critical points map to the same repelling fixed point. This map uses a different cut into pants.</p>
+        </div>
+        <iframe title="Rotatable genus-two Julia set" loading="lazy" src="lawson-julia.html"></iframe>
+        <nav aria-label="Lawson Julia set figures">
+          <a href="lawson-julia.html">Open viewer separately</a>
+          <a href="lawson-julia.png">High-resolution still</a>
+        </nav>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
